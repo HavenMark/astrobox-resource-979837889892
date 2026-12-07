@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979837889892",
+    "restype": "watchface",
+    "name": "小恶魔压力表盘",
+    "description": "采用GTA荣誉值图标，把设备测得的压力指数翻译成四种表情：状态优秀、状态正常、注意压力、压力过载。表情、背景和色带上的光点会随指数实时变化，抬腕一眼就能看出当前落在哪一档。表盘同时显示大号时间、星期与日期、电量百分比，深色底夜间不刺眼。压力指数由设备系统提供，本表盘仅做展示，不构成任何医疗建议。",
+    "preview": [
+      "media/2.webp",
+      "media/3.webp",
+      "media/four-pressure-states.gif"
+    ],
+    "icon": "media/devil-icon.webp",
+    "cover": "media/1.webp",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792
+    }
+  },
+  "ext": {}
+}
