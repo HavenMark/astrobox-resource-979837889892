@@ -11,7 +11,7 @@
       "media/shengming.png"
     ],
     "icon": "media/devil-icon.webp",
-    "cover": "media/1.jpg",
+    "cover": "media/1536 × 1024.webp",
     "author": [
       {
         "name": "HavenMark",
@@ -25,6 +25,16 @@
       "version": "1.1.0",
       "file_name": "downloads/resource.bin",
       "versionCode": 65792
+    },
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/resource-xmrw5.bin",
+      "versionCode": 65792
+    },
+    "xmb11": {
+      "version": "0.12.0",
+      "file_name": "downloads/PressureDevils-Band11.face",
+      "versionCode": 3072
     }
   },
   "ext": {}
