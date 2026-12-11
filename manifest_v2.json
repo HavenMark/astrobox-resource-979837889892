@@ -55,6 +55,11 @@
       "version": "0.12.0",
       "file_name": "downloads/PressureDevils-Band10.face",
       "versionCode": 3072
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/PressureDevils-WatchS4.face",
+      "versionCode": 65536
     }
   },
   "ext": {}
